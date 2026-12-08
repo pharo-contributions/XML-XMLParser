@@ -23,7 +23,7 @@ Class {
 	#package : 'XML-Parser'
 }
 
-{ #category : 'private ' }
+{ #category : 'private' }
 SAX2Parser class >> generateHandlerForwardingMethods [
 	"
 	self generateHandlerForwardingMethods
@@ -64,7 +64,7 @@ SAX2Parser class >> generateHandlerForwardingMethods [
 					classified: handlerCategory]]
 ]
 
-{ #category : 'private ' }
+{ #category : 'private' }
 SAX2Parser class >> generateMethodsInHandlerClasses [
 	"
 	self generateMethodsInHandlerClasses

@@ -41,7 +41,7 @@ XMLHTTPDecompressingReadStreamAdapterFactory class >> decompressingReadStreamAda
 	self subclassResponsibility
 ]
 
-{ #category : 'private ' }
+{ #category : 'private' }
 XMLHTTPDecompressingReadStreamAdapterFactory class >> errorUnsupportedCompression: aCompressionScheme [
 	XMLHTTPException
 		formatSignal: 'Unsupported compression scheme "{1}" for HTTP content'

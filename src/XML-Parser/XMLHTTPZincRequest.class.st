@@ -114,7 +114,7 @@ XMLHTTPZincRequest >> timeout: anInteger [
 	self zincClient timeout: anInteger
 ]
 
-{ #category : 'private ' }
+{ #category : 'private' }
 XMLHTTPZincRequest >> zincClient [
 	^ zincClient
 		ifNil: [
@@ -124,7 +124,7 @@ XMLHTTPZincRequest >> zincClient [
 					yourself]
 ]
 
-{ #category : 'private ' }
+{ #category : 'private' }
 XMLHTTPZincRequest >> zincRequest [
 	^ zincRequest
 		ifNil: [

@@ -27,7 +27,7 @@ XMLEnumerationAttributeValidator >> allowedValues: anAllowedValuesCollection [
 	allowedValues := anAllowedValuesCollection
 ]
 
-{ #category : 'private ' }
+{ #category : 'private' }
 XMLEnumerationAttributeValidator >> errorEnumerationContainsDuplicateValues [
 	XMLValidationException
 		formatSignal:
@@ -37,7 +37,7 @@ XMLEnumerationAttributeValidator >> errorEnumerationContainsDuplicateValues [
 		with: self element
 ]
 
-{ #category : 'private ' }
+{ #category : 'private' }
 XMLEnumerationAttributeValidator >> errorInvalidValue: aValue [
 	XMLValidationException
 		formatSignal: 'Invalid value "{1}" for attribute "{2}" of element <{3}>'
