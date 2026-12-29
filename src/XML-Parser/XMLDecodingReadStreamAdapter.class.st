@@ -97,6 +97,11 @@ XMLDecodingReadStreamAdapter >> next [
 			^ nextChar]
 ]
 
+{ #category : 'initialization' }
+XMLDecodingReadStreamAdapter >> on: aStream [
+	super on: (self class positionableStreamOn: aStream)
+]
+
 { #category : 'accessing' }
 XMLDecodingReadStreamAdapter >> peek [
 	^ peekChar
