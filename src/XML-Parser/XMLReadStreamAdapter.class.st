@@ -16,6 +16,18 @@ XMLReadStreamAdapter class >> onIfBinaryOrExternal: aStream [
 		ifFalse: [nil]
 ]
 
+{ #category : 'instance creation' }
+XMLReadStreamAdapter class >> positionableStreamOn: aStream [
+	"Encoding detection reads ahead and goes back with #position:. The stream
+	of an HTTP response can't go back, so it is wrapped with one that keeps the
+	last bytes it read. A stream may understand #position: and forward it to one
+	that doesn't, so try it instead of using respondsTo:"
+	^ [aStream position: aStream position.
+		aStream]
+		on: MessageNotUnderstood
+		do: [ZnPositionableReadStream on: aStream]
+]
+
 { #category : 'testing' }
 XMLReadStreamAdapter >> atEnd [
 	^ stream atEnd

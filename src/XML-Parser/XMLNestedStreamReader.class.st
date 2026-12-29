@@ -151,6 +151,7 @@ XMLNestedStreamReader >> detectEncoding [
 			"if it's not already an XMLDecodingReadStreamAdapter, just look
 			for an obvious leading byte-order mark and convert it if found,
 			and otherwise just leave it alone"
+			stream := XMLReadStreamAdapter positionableStreamOn: stream.
 			(XMLEncodingDetector on: stream) streamConverterForEncoding
 				ifNotNil: [:converter |
 					self decodeStreamWithConverter: converter]]
